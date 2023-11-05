@@ -1,2 +1,4 @@
+This is the home page for the wiki
 
-Stuff
+Pages:
+Math: Open
