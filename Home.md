@@ -2,12 +2,14 @@ This is the home page for the wiki
 
 Index:
 
-[Math](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Math),
+[Other](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Other)
 
-[Geography](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Geography),
+[Math](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Math)
 
-[Trivia](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Trivia),
+[Geography](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Geography)
 
-[Saves](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Save-System),
+[Trivia](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Trivia)
 
-[Change Log](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Change-Log).
+[Saves](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Save-System)
+
+[Change Log](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Change-Log)
