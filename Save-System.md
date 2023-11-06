@@ -1,2 +1,3 @@
 [Home](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki)
-Save stuff
+
+The save button on the main menu will take you to another menu with four options, save game which will save your current game, load game which will load your previus save, reset save which will reset your save file vack to its default state and check save which will give you a popup window showing you the contents of the save file.
