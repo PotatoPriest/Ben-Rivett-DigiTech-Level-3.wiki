@@ -1,2 +1,3 @@
 [Home](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki)
-Math stuff
+
+Their are 10 math questions in total, the first two are addition the second two are multiplication and the fith is addition and multiplication combined into one question. After that there is two subtractions questions followed by two divistion questions and finally the tenth questions is a combination of division addition and subtraction.
