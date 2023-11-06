@@ -64,4 +64,16 @@ October 22 2023, commit 36: Worked on the geopgraphy questions.
 
 October 24 2023, commit 37, 38: Started work on changing the geography questions from a type your answer question into a multi choice question. Finished the geography section.
 
-October 25 2023, commit 39: 
+October 25 2023, commit 39: Almost completed the trivia questions.
+
+October 26 2023, commit 40, 41, 42: Expanded the trivia questions, worked on the save system, fixed some bugs in the save system and cleaned up the code.
+
+October 31 2023, commit 43: Started to work on a shop where you can spend the score you get by adding a way to change the background colour.
+
+November 1 2023, commit 44: Worked on the backgrounds in the shop, added whether you had bought them or not to the save file and fixed a majour bug that stoped the save button from working.
+
+November 2 2023, commit 45: Worked on the background colours and started to add a function where in the math questions you can press the enter key to enter your answer.
+
+November 6 2023, commit 46, 47, 48: Finished the background in the shop and fully added them to the save file, finished adding the key press function and started work on adding backgrounds for the buttons in the shop.
+
+November 7 2023, commit 49: Finished adding the button backgrounds and added them to the save file.
