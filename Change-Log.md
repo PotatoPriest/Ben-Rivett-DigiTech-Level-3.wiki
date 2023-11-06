@@ -28,7 +28,7 @@ August 8 2023, commit 15: Worked on the user class and the saving system.
 
 August 17 2023, commit 16: Continued to work on the save system.
 
-**Restructure 2 (Final):**
+**Restart 2 (Final):**
 
 August 29 2023, commit 17, 18: Decided to restart again but having everything inside one class because I was strugling to get the classes to interact with each other (Had the save code in seperate class). Finished the main menu.
 
