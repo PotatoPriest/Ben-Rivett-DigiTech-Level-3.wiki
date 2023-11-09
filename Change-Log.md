@@ -76,4 +76,6 @@ November 2 2023, commit 45: Worked on the background colours and started to add 
 
 November 6 2023, commit 46, 47, 48: Finished the background in the shop and fully added them to the save file, finished adding the key press function and started work on adding backgrounds for the buttons in the shop.
 
-November 7 2023, commit 49: Finished adding the button backgrounds and added them to the save file.
+November 7 2023, commit 49, 50: Finished adding the button backgrounds and added them to the save file. Also Secret.
+
+November 9 2023, commit 51: Added text colour change and fixed a couple bugs.
