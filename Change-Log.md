@@ -78,4 +78,6 @@ November 6 2023, commit 46, 47, 48: Finished the background in the shop and full
 
 November 7 2023, commit 49, 50: Finished adding the button backgrounds and added them to the save file. Also Secret.
 
-November 9 2023, commit 51: Added text colour change and fixed a couple bugs.
+November 9 2023, commit 51, 52: Added text colour change and fixed a couple bugs, started work on improving the accessibility of the game.
+
+November 15 2023, commit 53: Fixed some more bugs and started to add images to the buttons for greater accessibility.
