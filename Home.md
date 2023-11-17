@@ -1,4 +1,4 @@
-This is the home page for the wiki
+This is the home page for the wiki.
 
 Front page on my game:
 
