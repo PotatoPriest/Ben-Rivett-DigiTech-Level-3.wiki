@@ -12,4 +12,6 @@ Index:
 
 [Saves](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Save-System)
 
+[Planning](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Planning)
+
 [Change Log](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki/Change-Log)
