@@ -1,6 +1,6 @@
 [Home](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki)
 
-![firefox_W9cuL1qVfD](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/assets/79816096/c06498ec-bc3b-4937-b85c-0159f91f907a)
+![firefox_ecczePwnOh](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/assets/79816096/53b94f8f-f896-4cb7-86e5-47efaad31625)
 
 **Question 1 and 2:**
 
