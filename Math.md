@@ -1,5 +1,7 @@
 [Home](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/wiki)
 
+![firefox_W9cuL1qVfD](https://github.com/PotatoPriest/Ben-Rivett-DigiTech-Level-3/assets/79816096/c06498ec-bc3b-4937-b85c-0159f91f907a)
+
 **Question 1 and 2:**
 
 The player will get randomly generated addition questions.
