@@ -81,3 +81,5 @@ November 7 2023, commit 49, 50: Finished adding the button backgrounds and added
 November 9 2023, commit 51, 52: Added text colour change and fixed a couple bugs, started work on improving the accessibility of the game.
 
 November 15 2023, commit 53: Fixed some more bugs and started to add images to the buttons for greater accessibility.
+
+November 17 2023, commit 54, 55, 56: Replaced all images that others made with images I made (except flags). Continued to work on adding images to the buttons for accessibility. Fixed a bug that prevented the buttons in the math questions from working.
